@@ -1,11 +1,8 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/banner-dark.png">
-  <img src="images/banner-light.png" width="100%" alt="Squared Automation. Automation². Know your change works before it reaches the machine.">
-</picture>
+<img src="images/banner.png" width="100%" alt="Squared Automation. Automation². Know your change works before it reaches the machine.">
 
-We are four Partners in Odense, Denmark, with more than 60 years of combined experience in industrial automation. We build machine software, from PLC and motion to safety and HMI, and we bring version control, automated tests, simulation and AI agents to how it is engineered. AI helps us work, and an engineer signs off every release.
+Squared Automation specifies, tests and documents changes to machine software, from PLC and motion to safety and HMI, so you know a change works before it reaches the machine.
 
-That is Automation²: automating automation.
+We are four Partners with deep roots in industrial automation, based in Odense, Denmark. Between us, we have more than 60 years of experience in industrial automation, from motion control, robotics and vision to safety functions, HMI and the communication that ties a line together. We started Squared Automation to build machine software and improve the way it is engineered, working together to automate how it is built, tested and delivered. That is Automation²: automating automation.
 
 ## Services
 
@@ -36,12 +33,6 @@ That is Automation²: automating automation.
   </tr>
 </table>
 
-## How we work
-
-Define the challenge. Build the test foundation. Implement, with human review. Release, with documented validation.
-
-Every change has a version, a test and a signature.
-
 ## Who you'll work with
 
 - [Michael Vestergaard](https://www.linkedin.com/in/michael-vestergaard-4526a25)
@@ -53,6 +44,4 @@ Every change has a version, a test and a signature.
 
 [squaredautomation.com](https://squaredautomation.com) · [contact@squaredautomation.com](mailto:contact@squaredautomation.com)
 
-Squared Automation ApS · Telehøjen 1, 5220 Odense SØ · CVR 46890779
-
-**Engineering the next step in automation.**
+Squared Automation ApS · Telehøjen Business Park, Telehøjen 1, 5220 Odense SØ · CVR 46890779
