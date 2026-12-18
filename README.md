@@ -1,6 +1,6 @@
 # Squared Automation on GitHub
 
-This repository holds the public profile page of the Squared Automation organisation. GitHub shows [profile/README.md](profile/README.md) on [github.com/Squared-Automation](https://github.com/Squared-Automation) to everyone. Partners see a members-only page instead, from the private `.github-private` repository.
+This repository holds the public profile page of the Squared Automation organisation. GitHub shows [profile/README.md](profile/README.md) on [github.com/Squared-Automation](https://github.com/Squared-Automation) to everyone.
 
 Everything here is public. Keep it to what is already on [squaredautomation.com](https://squaredautomation.com).
 
