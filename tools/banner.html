@@ -2,27 +2,32 @@
 <html>
 <head>
 <meta charset="utf-8" />
-<!-- The GitHub profile banner, built like the website's social preview (scripts/social-preview.html
-on design-guidelines) from the brand repo checked out next to this one (../brand). ?theme=dark renders the Ink version. -->
+<!-- The GitHub profile banner, set like the website's Home hero on design-guidelines: a flat
+surface ground with no grain, the hero's window light (Paper only), the lockup, Automation² with
+the Tag as its 2, and the UVP. The brand line stays off, as on the site's pages. Fonts, lockups and
+tokens come from the brand repo checked out next to this one (../brand). ?theme=dark renders the
+Ink version. -->
 <link rel="stylesheet" href="../../brand/tokens/tokens.css" />
-<link rel="stylesheet" href="../../brand/components/bundle.css" />
 <style>
 html, body { margin: 0; }
-body { width: 1280px; height: 400px; overflow: hidden; position: relative; }
-.ground { position: absolute; inset: 0; }
-[data-theme="dark"] .ground { background-color: var(--surface); background-image: none; }
-[data-theme="dark"] .ground::after { content: ""; position: absolute; inset: 0; background: url(../../brand/textures/paper-grain.png) 0 0 / 512px 512px; opacity: 0.5; }
+body { width: 1280px; height: 400px; overflow: hidden; position: relative; background: var(--surface); color: var(--ink); font-family: Oxanium, 'Arial Narrow', Arial, sans-serif; }
+/* The Home hero's window light, from layout.css's .window-light. */
+.light { position: absolute; inset: 0; background-image: radial-gradient(ellipse closest-side at 30% 35%, rgb(255 252 244 / 0.35), transparent); }
+[data-theme="dark"] .light { display: none; }
 .lockup { position: absolute; left: 72px; top: 56px; height: 52px; }
-.sa-headline { position: absolute; left: 68px; top: 168px; font-size: 88px; }
-.uvp { position: absolute; left: 72px; top: 284px; width: 560px; margin: 0; font-family: var(--font-sans); font-weight: 600; font-size: 28px; line-height: 1.3; color: var(--ink); }
-.line { position: absolute; right: 64px; top: 70px; width: 500px; }
+h1 { position: absolute; left: 68px; top: 168px; margin: 0; font-size: 96px; line-height: 1; font-weight: 700; letter-spacing: -0.02em; white-space: nowrap; }
+/* The Home heading's orange 2 block (.home-two in src/routes/+page.svelte). */
+.two { display: inline-block; width: 0.5em; height: 0.5em; margin-left: 0.08em; vertical-align: 0.24em; rotate: 4deg; background: var(--signal);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.25), inset 0 -2px 0 rgb(0 0 0 / 0.15), var(--shadow-tag); }
+.two svg { display: block; width: 100%; height: 100%; fill: var(--paper); }
+/* The UVP, set as the hero's type-h2. */
+.uvp { position: absolute; left: 72px; top: 296px; width: 760px; margin: 0; font-size: 36px; line-height: 1.15; font-weight: 600; }
 </style>
 </head>
 <body>
-<div class="ground sa-paper"></div>
+<div class="light"></div>
 <img class="lockup" id="lockup" src="../../brand/logos/sa-lockup.svg" alt="" />
-<img class="line" src="../../brand/graphics/brandline-crafted.png" alt="" />
-<h1 class="sa-headline">Automation<span class="sa-tag sa-headline-two"><span class="sa-tag-2"></span></span></h1>
+<h1>Automation<span class="two"><svg viewBox="0 0 100 100"><path d="M30.078 79V60.087Q30.078 48.571 40.165 46.554L55.716 43.444Q57.817 43.023 57.817 40.67V34.449Q57.817 31.928 55.295 31.928H31.76V25.371L37.391 21H55.8Q69.922 21 69.922 35.122V40.585Q69.922 52.101 59.835 54.119L44.284 57.229Q42.183 57.649 42.183 60.003V68.072H69.922V79Z"/></svg></span></h1>
 <p class="uvp">Know your change works before it reaches the machine.</p>
 <script>
 if (location.search.includes('theme=dark')) {

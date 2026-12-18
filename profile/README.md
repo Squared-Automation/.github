@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/banner-dark.png">
-  <img src="images/banner-light.png" width="100%" alt="Squared Automation. Automation². Know your change works before it reaches the machine. Software thinking. Industrial context.">
+  <img src="images/banner-light.png" width="100%" alt="Squared Automation. Automation². Know your change works before it reaches the machine.">
 </picture>
 
 We are four Partners in Odense, Denmark, with more than 60 years of combined experience in industrial automation. We build machine software, from PLC and motion to safety and HMI, and we bring version control, automated tests, simulation and AI agents to how it is engineered. AI helps us work, and an engineer signs off every release.

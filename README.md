@@ -12,7 +12,7 @@ The copy follows the website: the UVP, the four Services and their summaries, th
 
 `profile/images` holds generated images. Don't edit them by hand.
 
-- **Banners**: `banner-light.png` (Paper) and `banner-dark.png` (Ink), 2560 × 800. GitHub shows the one that matches the reader's theme. They are built like the website's social preview, from the brand repository's tokens, components, lockups, brand line and paper grain. To rebuild them, check out `brand` next to this repository and run from this folder:
+- **Banners**: `banner-light.png` (Paper) and `banner-dark.png` (Ink), 2560 × 800. GitHub shows the one that matches the reader's theme. They are set like the website's Home hero on design-guidelines: a flat `surface` ground with no grain, the lockup, Automation² with the Tag as its 2, and the UVP. The fonts, lockups and tokens come from the brand repository. To rebuild them, check out `brand` next to this repository and run from this folder:
 
   ```powershell
   & "C:\Program Files\Google\Chrome\Application\chrome.exe" --headless=new --hide-scrollbars --allow-file-access-from-files --force-device-scale-factor=2 --window-size=1280,400 --virtual-time-budget=3000 --screenshot="$PWD\profile\images\banner-light.png" "file:///$PWD/tools/banner.html"
